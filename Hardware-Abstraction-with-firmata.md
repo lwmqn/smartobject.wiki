@@ -363,7 +363,7 @@ npm install coap-node
 
 ### 3. Create a file client.js in /app folder and write some code
 
-* [[1] coap-node basic usage](https://github.com/PeterEB/coap-node#Usage)
+* [[1] coap-node basic usage](https://github.com/PeterEB/coap-node/wiki#Usage)
 
 ```js
 var so = require('./smartobj.js'),
@@ -416,8 +416,8 @@ npm install coap-shepherd
 
 ### 3. Edit server.js
 
-* [[1] coap-shepherd basic usage](https://github.com/PeterEB/coap-shepherd#Usage)
-* [[2] cserver 'ind' event and qnode APIs](https://github.com/PeterEB/coap-shepherd#5-apis-and-events)
+* [[1] coap-shepherd basic usage](https://github.com/PeterEB/coap-shepherd/wiki#4-usage)
+* [[2] cserver 'ind' event and qnode APIs](https://github.com/PeterEB/coap-shepherd/wiki#event-ind)
 
 ```js
 var cserver = require('coap-shepherd');
